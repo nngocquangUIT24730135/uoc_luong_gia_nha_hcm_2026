@@ -1,0 +1,42 @@
+[
+  {
+    "step": "Dữ liệu thô (Silver)",
+    "rows": 642
+  },
+  {
+    "step": "Sau lọc trùng URL",
+    "rows": 642
+  },
+  {
+    "step": "Có Price & Area hợp lệ",
+    "rows": 642
+  },
+  {
+    "step": "Sau lọc tin rác (Title)",
+    "rows": 640
+  },
+  {
+    "step": "Sau lọc dãy trọ/CHDV",
+    "rows": 583
+  },
+  {
+    "step": "Sau lọc strict-residential",
+    "rows": 548
+  },
+  {
+    "step": "Sau lọc trùng nội dung (chặt)",
+    "rows": 478
+  },
+  {
+    "step": "Sau lọc trùng mềm (District/Price/Area)",
+    "rows": 457
+  },
+  {
+    "step": "Sau lọc lỗi cực đoan",
+    "rows": 445
+  },
+  {
+    "step": "Sau lọc IQR (k=1.5) theo Zone",
+    "rows": 424
+  }
+]

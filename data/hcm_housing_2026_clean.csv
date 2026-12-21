@@ -1,0 +1,425 @@
+﻿Address,District,Zone,Area,Frontage,Length,Area_Mismatch,Access Road,Road_Type,House Direction,Balcony Direction,Floors,Bedrooms,Bathrooms,Has_Elevator,Legal Status,Furniture State,Price,Price_per_m2,Post_Date
+"Đường Trần Quang Diệu, 13, Quận 3, TP. HCM",Quận 3,Trung tâm,131.0,4.0,9.0,1,,Mặt tiền,Đông,Unknown,5.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,10.4,79.38931297709924,2026-11-18
+"59/37, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,66.0,4.3,16.5,0,4.0,Hẻm xe hơi,Đông Nam,Unknown,3.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.95,90.15151515151516,2026-12-20
+"Đường Nguyễn Văn Khối, 9, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,55.0,6.5,10.0,0,10.0,Mặt tiền,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,7.65,139.0909090909091,2026-12-07
+"Đường Dương Quảng Hàm, 6, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,78.0,4.8,17.0,0,7.0,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,7.0,1,Sổ đỏ/ Sổ hồng,Full nội thất,13.6,174.35897435897436,2026-12-17
+Tô Hiệu Phường Tân Thới Hòa Tân Phú Hồ Chí Minh,Tân Phú,Cận trung tâm,52.0,,,0,4.0,Hẻm xe hơi,Tây,Tây,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.45,104.8076923076923,2026-12-15
+"Đường Vạn Kiếp, 1, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,99.0,4.0,8.0,1,,Mặt tiền,Đông,Unknown,3.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,4.6,46.464646464646464,2026-12-09
+"Đường Nguyên Hồng, 11, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,56.0,3.0,9.5,0,,Mặt tiền,Đông Bắc,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,4.95,88.39285714285714,2026-11-23
+"Đường Bạch Đằng, 15, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,118.0,4.3,14.0,0,,Hẻm nhỏ,Đông,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,4.6,38.983050847457626,2026-12-09
+"Đường Trường Chinh, 14, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,83.0,3.4,8.0,1,,Hẻm xe hơi,Tây Bắc,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,6.5,78.3132530120482,2026-11-28
+"Đường Thành Thái, 14, Quận 10, TP. HCM",Quận 10,Trung tâm,89.0,3.7,8.0,1,,Hẻm xe hơi,Đông Bắc,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.8,65.1685393258427,2026-11-22
+"Đường Ngô Gia Tự, 9, Quận 10, TP. HCM",Quận 10,Trung tâm,101.0,3.8,11.0,1,,Hẻm xe hơi,Tây Nam,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,8.2,81.18811881188118,2026-11-27
+"4/7H Tân Hiệp 19, Xã Tân Hiệp, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,430.0,14.0,31.0,0,6.0,Hẻm xe hơi,Nam,Nam,2.0,,,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,22.0,51.16279069767442,2026-06-29
+"Đường Hàn Hải Nguyên, 2, Quận 11, TP. HCM",Quận 11,Cận trung tâm,94.0,3.4,13.0,1,,Hẻm xe hơi,Tây,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,8.2,87.23404255319149,2026-12-11
+"1979 huỳnh tấn phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,60.0,5.0,,0,6.0,Hẻm xe hơi,Tây,Tây,,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,7.1,118.33333333333333,2026-07-04
+"Đường Hà Huy Giáp, Thạnh Lộc, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,80.0,4.5,18.0,0,10.0,Hẻm xe hơi,Unknown,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,7.1,88.75,2026-12-15
+"Đường Nguyễn Thiện Thuật, 3, Quận 3, TP. HCM",Quận 3,Trung tâm,110.0,3.1,10.0,1,,Hẻm xe hơi,Đông Bắc,Unknown,5.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,7.8,70.9090909090909,2026-11-29
+"Đường Âu Dương Lân, 3, Quận 8, TP. HCM",Quận 8,Cận trung tâm,96.0,3.2,10.0,1,,Hẻm xe hơi,Đông,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.28,55.0,2026-12-20
+"Đường Bành Văn Trân, 7, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,95.0,4.0,8.2,1,,Unknown,Tây Nam,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,6.3,66.3157894736842,2026-12-19
+"Đường Lê Văn Quới, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,74.0,11.0,10.0,0,8.0,Hẻm xe hơi,Unknown,Unknown,5.0,7.0,8.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,8.5,114.86486486486487,2026-11-23
+"Đường Hoàng Diệu, 10, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,70.0,3.0,12.0,0,,Unknown,Tây Bắc,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.6,65.71428571428571,2026-12-18
+"Đường Nguyễn Giản Thanh, 15, Quận 10, TP. HCM",Quận 10,Trung tâm,72.0,4.6,17.0,0,8.0,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,14.9,206.94444444444446,2026-11-24
+"Đường Tô Hiến Thành, 15, Quận 10, TP. HCM",Quận 10,Trung tâm,185.0,3.7,17.0,1,,Hẻm xe hơi,Tây Nam,Unknown,5.0,6.0,5.0,1,Sổ đỏ/ Sổ hồng,Unknown,13.9,75.13513513513513,2026-12-04
+"Đường Tô Hiến Thành, 14, Quận 10, TP. HCM",Quận 10,Trung tâm,84.0,5.8,4.4,1,,Hẻm xe hơi,Tây Bắc,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.0,95.23809523809524,2026-11-24
+"Đường Trường Sơn, 15, Quận 10, TP. HCM",Quận 10,Trung tâm,150.0,7.5,20.0,0,12.0,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,42.5,283.3333333333333,2026-11-30
+"Đường Đặng Văn Ngữ, 14, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,84.0,3.2,9.7,1,,Mặt tiền,Tây Bắc,Unknown,4.0,2.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.95,106.54761904761905,2026-12-08
+"Đường Nguyên Hồng, 11, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,97.0,5.9,16.0,0,8.0,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,13.2,136.08247422680412,2026-12-03
+"Đường Bùi Hữu Nghĩa, 2, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,93.0,6.1,15.0,0,7.0,Hẻm xe hơi,Unknown,Unknown,4.0,9.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,15.9,170.96774193548387,2026-11-25
+"Thành phố Hồ Chí Minh, Phú Nhuận",Phú Nhuận,Trung tâm,45.0,7.7,7.4,0,,Hẻm nhỏ,Unknown,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,9.4,208.88888888888889,2026-06-04
+"Đường Lê Văn Sỹ, 13, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,123.0,7.0,7.0,1,,Hẻm nhỏ,Nam,Unknown,3.0,4.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.8,71.54471544715447,2026-11-30
+"Đường Bạch Đằng, 15, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,140.0,3.8,18.8,0,,Hẻm nhỏ,Đông Nam,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.5,39.285714285714285,2026-12-10
+"Đường Nguyễn Ngọc Lộc, 14, Quận 10, TP. HCM",Quận 10,Trung tâm,80.0,15.0,5.5,0,,Mặt tiền,Đông Bắc,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.5,93.75,2026-11-23
+"Đường Thành Thái, 12, Quận 10, TP. HCM",Quận 10,Trung tâm,190.0,4.0,12.0,1,,Hẻm xe hơi,Đông Nam,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.5,60.526315789473685,2026-12-06
+"Đường Kênh Tân Hóa, Hòa Thạnh, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,65.0,5.8,11.0,0,4.0,Hẻm xe hơi,Unknown,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,121.53846153846153,2026-12-15
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,69.0,4.3,16.0,0,,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.9,85.5072463768116,2026-12-18
+"Đường Cách Mạng Tháng Tám, 12, Quận 10, TP. HCM",Quận 10,Trung tâm,68.0,3.0,8.0,1,,Hẻm xe hơi,Đông Nam,Unknown,3.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.55,96.32352941176471,2026-12-14
+"Đường 3/2, 12, Quận 10, TP. HCM",Quận 10,Trung tâm,79.0,3.4,12.0,0,,Hẻm xe hơi,Nam,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.7,84.81012658227849,2026-12-20
+"Đường Thống Nhất, 11, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,168.0,12.0,14.0,0,6.0,Hẻm xe hơi,Unknown,Unknown,1.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.9,58.92857142857143,2026-11-28
+"Đường Lê Văn Sỹ, 14, Quận 3, TP. HCM",Quận 3,Trung tâm,48.0,3.0,4.0,1,,Unknown,Tây Nam,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.95,40.625,2026-11-26
+"Đường Cống Quỳnh, Cầu Ông Lãnh, Quận 1, TP. HCM",Quận 1,Trung tâm,73.0,3.4,10.0,1,,Hẻm xe hơi,Bắc,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,108.21917808219177,2026-12-16
+"Đường Lý Chính Thắng, 8, Quận 3, TP. HCM",Quận 3,Trung tâm,64.0,4.5,4.6,1,,Hẻm xe hơi,Tây Nam,Unknown,4.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.85,60.15625,2026-12-16
+"Đường Võ Thị Sáu, 5, Quận 3, TP. HCM",Quận 3,Trung tâm,55.0,3.1,10.0,0,,Hẻm nhỏ,Tây Nam,Unknown,3.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,143.63636363636363,2026-11-17
+"Đường Nguyễn Trãi, 7, Quận 5, TP. HCM",Quận 5,Trung tâm,286.0,4.0,12.5,1,,Mặt tiền,Bắc,Unknown,6.0,10.0,11.0,0,Sổ đỏ/ Sổ hồng,Unknown,37.0,129.37062937062936,2026-12-15
+"Đường Nguyễn Trãi, 2, Quận 5, TP. HCM",Quận 5,Trung tâm,36.0,2.8,7.4,0,,Hẻm nhỏ,Đông Bắc,Unknown,2.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.6,100.0,2026-11-29
+"Đường Nguyễn Trãi, 11, Quận 5, TP. HCM",Quận 5,Trung tâm,103.0,4.0,14.0,0,,Mặt tiền,Bắc,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.5,92.23300970873787,2026-12-08
+"Đường Trần Hưng Đạo, Bến Thành, Quận 1, TP. HCM",Quận 1,Trung tâm,40.0,2.3,9.0,0,,Hẻm xe hơi,Đông Bắc,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.515,87.875,2026-12-19
+"Đường Phú Hòa, 8, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,22.0,2.7,8.0,0,,Mặt tiền,Tây Bắc,Unknown,4.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.2,190.9090909090909,2026-11-27
+"Đường Thép Mới, 12, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,48.0,4.3,12.0,0,,Mặt tiền,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,9.2,191.66666666666666,2026-11-27
+"Đường Nguyễn Văn Săng, Tân Sơn Nhì, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,117.0,5.0,23.0,0,4.0,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.2,78.63247863247864,2026-12-17
+"Đường Nguyễn Cửu Đàm, Tân Sơn Nhì, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,62.0,5.0,12.5,0,8.0,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.3,150.0,2026-12-16
+"Đường Nguyễn Hồng Đào, 14, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,67.0,4.0,17.0,0,3.5,Hẻm nhỏ,Unknown,Unknown,5.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,117.91044776119404,2026-11-27
+"Đường Phạm Hữu Lầu, Phú Mỹ, Quận 7, TP. HCM",Quận 7,Cận trung tâm,90.0,,,0,14.0,Mặt tiền,Bắc,Unknown,4.0,6.0,6.0,1,Sổ đỏ/ Sổ hồng,Full nội thất,17.5,194.44444444444446,2026-12-20
+Liên Khu 1-6 Phường Bình Trị Đông Bình Tân Hồ Chí Minh,Bình Tân,Vùng ven nội thành,56.0,4.0,14.0,0,6.0,Mặt tiền,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.62,100.35714285714286,2026-12-06
+"Đường Cống Lở, 15, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,50.0,5.0,10.0,0,8.0,Hẻm xe hơi,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,158.0,2026-11-30
+"Đường Nguyễn Sỹ Sách, 15, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,51.0,3.4,15.0,0,4.0,Hẻm xe hơi,Unknown,Unknown,3.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.2,101.96078431372548,2026-11-28
+"Đường Trường Sa, 3, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,165.0,4.0,16.0,1,,Mặt tiền,Tây Nam,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.65,70.60606060606061,2026-12-03
+"Đường Cống Lở, 15, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,367.0,4.0,17.6,1,,Mặt tiền,Tây Bắc,Unknown,6.0,6.0,7.0,1,Sổ đỏ/ Sổ hồng,Unknown,15.5,42.23433242506812,2026-12-10
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,122.0,4.0,5.1,1,,Mặt tiền,Unknown,Unknown,2.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,7.35,60.24590163934426,2026-11-19
+"Đường Tám Danh, 4, Quận 8, TP. HCM",Quận 8,Cận trung tâm,72.0,3.1,25.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,6.98,96.94444444444444,2026-12-19
+"Trần Xuân Soạn, phường Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,43.7,3.7,13.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,5.7,130.43478260869566,2026-07-08
+"672 Huỳnh Tấn Phát, Quận 7, TP. HCM",Quận 7,Cận trung tâm,76.0,4.0,21.6,0,5.0,Hẻm xe hơi,Unknown,Unknown,,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,6.4,84.21052631578948,2026-07-12
+"Đường Hương lộ 2, Bình Trị Đông A, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,176.0,13.0,13.5,0,8.0,Hẻm xe hơi,Unknown,Unknown,5.0,7.0,8.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.9,67.61363636363636,2026-12-09
+"Đường Trường Sa, 12, Quận 3, TP. HCM",Quận 3,Trung tâm,80.0,3.0,10.0,1,,Mặt tiền,Tây Bắc,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.65,70.625,2026-12-05
+"Đường Huỳnh Tịnh Của, 8, Quận 3, TP. HCM",Quận 3,Trung tâm,55.0,3.7,12.0,0,,Hẻm nhỏ,Bắc,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,109.0909090909091,2026-11-26
+"Đường Cống Quỳnh, Cầu Ông Lãnh, Quận 1, TP. HCM",Quận 1,Trung tâm,165.0,3.0,13.0,1,,Hẻm xe hơi,Bắc,Unknown,5.0,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.0,66.66666666666667,2026-12-17
+"Đường Cách Mạng Tháng Tám, 10, Quận 3, TP. HCM",Quận 3,Trung tâm,88.0,4.0,18.0,0,,Hẻm xe hơi,Tây Bắc,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.5,130.6818181818182,2026-11-28
+"Đường Lê Văn Sỹ, 12, Quận 3, TP. HCM",Quận 3,Trung tâm,77.0,3.4,20.0,0,,Mặt tiền,Nam,Unknown,2.0,6.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.65,112.33766233766234,2026-11-30
+"14 Đường 223, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,132.0,,,0,,Hẻm xe hơi,Đông,Đông,1.0,4.0,6.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,6.05,45.833333333333336,2026-07-03
+"Đường Lâm Thị Hố, Tân Chánh Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,69.0,5.0,,0,5.0,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,6.4,92.7536231884058,2026-12-09
+"Đường Nguyễn Đình Chiểu, 4, Quận 3, TP. HCM",Quận 3,Trung tâm,37.0,3.2,8.5,0,,Hẻm nhỏ,Tây Nam,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.9,132.43243243243242,2026-11-28
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,52.0,4.0,13.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.85,112.5,2026-11-27
+"Đường Cách Mạng Tháng Tám, 5, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,45.0,6.0,7.5,0,,Hẻm xe hơi,Tây Bắc,Unknown,2.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.25,94.44444444444444,2026-12-18
+"Đường Cống Lở, 15, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,367.0,4.0,17.6,1,,Mặt tiền,Tây Bắc,Unknown,6.0,6.0,7.0,1,Sổ đỏ/ Sổ hồng,Unknown,15.55,42.37057220708447,2026-12-10
+Quách Đình Bảo Phường Phú Thạnh Tân Phú Hồ Chí Minh,Tân Phú,Cận trung tâm,60.0,,,0,12.0,Mặt tiền,Đông Bắc,Đông Bắc,5.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.7,145.0,2026-12-16
+"Đường Thành Thái, 12, Quận 10, TP. HCM",Quận 10,Trung tâm,202.0,4.0,12.0,1,,Hẻm xe hơi,Đông Bắc,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.8,58.415841584158414,2026-12-06
+"Đường NGUYỄN BÌNH, NHÀ BÈ, TP. HCM",Nhà Bè,Ngoại thành,300.0,4.0,25.0,1,,Unknown,Unknown,Unknown,3.0,5.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,2.59,8.633333333333333,2026-12-04
+"Đường 3/2, 14, Quận 10, TP. HCM",Quận 10,Trung tâm,50.0,3.5,10.0,0,,Hẻm xe hơi,Đông Bắc,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,120.0,2026-12-01
+"Đường Hà Thị Đát, Tân Sơn Nhì, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,68.0,4.0,17.0,0,6.0,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.9,130.88235294117646,2026-12-10
+"Đường Lũy Bán Bích, Tân Thành, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,96.0,4.4,24.0,0,8.0,Mặt tiền,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,15.6,162.5,2026-12-14
+Phú Thọ Hòa Phường Phú Thọ Hòa Tân Phú Hồ Chí Minh,Tân Phú,Cận trung tâm,33.0,4.05,8.0,0,3.0,Hẻm nhỏ,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,4.05,122.72727272727273,2026-12-12
+"21 Đường Minh Phụng - P5 - Q6 - TPHCM, Quận 6",Quận 6,Cận trung tâm,64.7,,,0,,Mặt tiền,Đông Bắc,Đông Bắc,4.0,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,15.5,239.56723338485315,2026-08-15
+"Đường Nguyễn Kiệm, 9, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,102.0,4.1,24.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Nhà trống,15.9,155.88235294117646,2026-06-05
+"Đường Hoàng Hoa Thám, 5, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,84.0,4.0,8.0,1,,Hẻm nhỏ,Tây Bắc,Unknown,3.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.3,51.19047619047619,2026-12-13
+"Bà Hom, Phú Lâm, Hồ Chí Minh, Quận 6",Quận 6,Cận trung tâm,52.0,4.6,12.0,0,,Unknown,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,4.968,95.53846153846153,2026-07-25
+"Đường Lê Văn Quới, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,104.0,5.0,21.0,0,8.0,Hẻm xe hơi,Unknown,Unknown,6.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.8,65.38461538461539,2026-11-25
+"Bà Ký, Bình Tây, Quận 6, TP. HCM",Quận 6,Cận trung tâm,51.0,4.25,12.2,0,4.5,Hẻm xe hơi,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.86,134.50980392156862,2026-07-19
+"Đường Đặng Nhữ Lâm, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,36.0,3.0,12.0,0,,Hẻm nhỏ,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.6,127.77777777777777,2026-12-15
+"Đường Lê Trọng Tấn, Tây Thạnh, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,105.0,4.2,23.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,16.2,154.28571428571428,2026-12-10
+"Đường Hòa Bình, Hiệp Tân, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,153.0,6.5,25.0,0,,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.5,81.69934640522875,2026-12-10
+"Đường Hoàng Xuân Nhị, Phú Trung, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,105.0,5.2,21.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.9,113.33333333333333,2026-12-11
+"Đường Nguyễn Văn Săng, Tân Sơn Nhì, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,168.0,5.6,30.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,16.5,98.21428571428571,2026-12-11
+"38// Đô Đốc Long, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,45.0,4.05,10.0,0,8.0,Hẻm xe hơi,Unknown,Unknown,,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.1,157.77777777777777,2026-12-14
+"Đường Vườn Lài, Phú Thọ Hòa, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,97.0,,,0,,Hẻm xe hơi,Đông Nam,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,15.8,162.88659793814432,2026-12-15
+"Đường Phạm Vấn, Phú Thọ Hòa, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,149.0,8.0,19.0,0,,Mặt tiền,Unknown,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,17.95,120.46979865771812,2026-12-14
+"Đường Cách Mạng, Tân Thành, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,74.0,4.1,18.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.5,128.3783783783784,2026-12-14
+"Đường Nguyễn Văn Yến, Tân Thới Hòa, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,136.0,6.5,22.0,0,,Mặt tiền,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,15.9,116.91176470588235,2026-12-15
+D9 Phường Tây Thạnh Tân Phú Hồ Chí Minh,Tân Phú,Cận trung tâm,64.0,4.5,14.0,0,,Unknown,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.95,92.96875,2026-12-15
+"Đường Phan Văn Trị, 10, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,50.0,4.0,12.5,0,,Mặt tiền,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,6.5,130.0,2026-11-30
+"Đường Phan Văn Trị, 7, Quận 5, TP. HCM",Quận 5,Trung tâm,42.0,3.2,13.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.2,147.61904761904762,2026-04-08
+"Đường Trần Phú, 4, Quận 5, TP. HCM",Quận 5,Trung tâm,86.0,4.0,22.0,0,,Mặt tiền,Unknown,Unknown,4.0,12.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,17.9,208.13953488372093,2026-03-14
+"Đường Lê Hồng Phong, 2, Quận 5, TP. HCM",Quận 5,Trung tâm,46.0,3.5,10.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.6,165.2173913043478,2026-03-23
+"Đường Bạch Đằng, 24, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,94.0,7.3,13.0,0,,Mặt tiền,Unknown,Unknown,3.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,26.0,276.59574468085106,2026-11-23
+"Đường Phan Văn Trị, 11, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,69.0,4.0,17.23,0,,Unknown,Unknown,Unknown,3.0,5.0,,0,Sổ đỏ/ Sổ hồng,Full nội thất,11.85,171.7391304347826,2026-11-26
+"Thành phố Hồ Chí Minh, Bình Thạnh",Bình Thạnh,Trung tâm,43.0,4.3,10.0,0,,Hẻm xe hơi,Unknown,Unknown,4.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.1,211.62790697674419,2026-11-25
+"Đường Huỳnh Văn Bánh, 12, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,63.0,3.0,11.0,0,,Hẻm xe hơi,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.4,101.58730158730158,2026-05-24
+"Đường Thích Quảng Đức, 5, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,42.0,4.0,10.0,0,,Hẻm nhỏ,Unknown,Unknown,5.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.79,233.0952380952381,2026-05-31
+"Đường Trường Sa, 17, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,65.0,5.0,15.0,0,,Mặt tiền,Unknown,Unknown,5.0,6.0,7.0,0,Sổ đỏ/ Sổ hồng,Unknown,13.5,207.69230769230768,2026-06-01
+"Đường , 7, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,40.0,3.7,,0,,Mặt tiền,Đông Bắc,Unknown,2.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.7,167.5,2026-12-11
+"Đường Lê Văn Sỹ, 11, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,117.0,4.0,8.0,1,,Hẻm nhỏ,Unknown,Unknown,5.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.2,78.63247863247864,2026-06-02
+"Đường Phan Đăng Lưu, 5, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,45.0,4.1,10.5,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.3,184.44444444444446,2026-06-02
+"Đường Hồ Văn Huê, 14, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,39.0,4.5,9.0,0,,Hẻm xe hơi,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.6,169.23076923076923,2026-06-13
+"Đường Thích Quảng Đức, 5, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,42.0,4.0,10.2,0,,Hẻm xe hơi,Unknown,Unknown,5.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.59,228.33333333333334,2026-06-12
+"Đường Gò Dưa, Tam Bình, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,56.0,7.0,8.0,0,,Unknown,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.59,81.96428571428571,2026-12-05
+"Đường Quốc Lộ 13, Hiệp Bình Phước, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,102.0,6.3,16.0,0,,Mặt tiền,Unknown,Unknown,4.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.98,88.03921568627452,2026-12-07
+"Đường Trần Khắc Chân, 9, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,67.0,3.9,18.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.2,182.08955223880596,2026-12-18
+"Đường Hồ Bá Kiện, 15, Quận 10, TP. HCM",Quận 10,Trung tâm,60.0,9.5,9.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,16.2,270.0,2026-12-14
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,50.0,4.0,12.5,0,,Hẻm xe hơi,Unknown,Unknown,2.0,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.9,98.0,2026-12-14
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,122.0,5.1,24.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,4.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.95,56.967213114754095,2026-12-14
+"Đường Long Thuận, Trường Thạnh, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,460.0,10.0,46.0,0,,Unknown,Unknown,Unknown,3.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,25.4,55.21739130434783,2026-12-01
+"Đường Cách Mạng Tháng Tám, 1, Quận 10, TP. HCM",Quận 10,Trung tâm,157.0,,,0,,Hẻm xe hơi,Đông Nam,Unknown,5.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,9.5,60.50955414012739,2026-12-01
+"Đường Gò Dưa, Tam Bình, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,216.0,7.5,35.0,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,16.98,78.61111111111111,2026-12-09
+"Đường Số 494, Tăng Nhơn Phú A, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,50.0,4.2,12.0,0,,Unknown,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.14,122.8,2026-12-02
+"Đường Đinh Tiên Hoàng, Đa Kao, Quận 1, TP. HCM",Quận 1,Trung tâm,75.0,4.0,19.0,0,,Mặt tiền,Unknown,Unknown,4.0,5.0,5.0,1,Sổ đỏ/ Sổ hồng,Unknown,29.5,393.3333333333333,2026-12-10
+"Đường lý nhơn,, xã an thới đông , cần giờ, hồ chí minh .",Cần Giờ,Ngoại thành,110.0,6.0,,0,,Mặt tiền,Bắc,Bắc,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.2,38.18181818181818,2026-07-21
+"Đường Huỳnh Thị Hai, Trung Mỹ Tây, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,81.0,5.0,4.0,1,,Hẻm xe hơi,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.2,39.50617283950617,2026-12-17
+"Thành phố Hồ Chí Minh, Quận 3",Quận 3,Trung tâm,30.0,3.1,9.5,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.9,296.6666666666667,2026-11-18
+"Đường Phạm Hùng, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,88.0,5.0,18.0,0,,Mặt tiền,Unknown,Unknown,2.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.1,57.95454545454545,2026-12-01
+"Đường Đường số 9, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,147.0,7.0,21.0,0,,Unknown,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.3,83.6734693877551,2026-12-02
+"Đường Quang Trung, 10, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,28.0,3.5,9.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.7,96.42857142857143,2026-12-05
+"Đường Quang Trung, 10, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,30.0,3.5,9.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.7,90.0,2026-12-05
+"Đường Phan Huy Ích, 12, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,30.0,,,0,3.0,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,4.0,133.33333333333334,2026-12-11
+"Đường Quang Trung, 10, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,68.0,4.0,23.0,0,,Mặt tiền,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.0,132.35294117647058,2026-12-19
+"362/17 Nguyễn Đình Chiểu - P4 - Q3 -TPHCM, Quận 3",Quận 3,Trung tâm,360.0,,,0,,Mặt tiền,Tây Nam,Tây Nam,,6.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,15.0,41.666666666666664,2026-07-24
+"Đường Lê Văn Sỹ, 3, Quận 3, TP. HCM",Quận 3,Trung tâm,31.0,5.2,,0,,Hẻm xe hơi,Đông Nam,Unknown,3.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.8,251.61290322580646,2026-11-17
+"Thành phố Hồ Chí Minh, Quận 3",Quận 3,Trung tâm,36.0,3.0,11.2,0,,Mặt tiền,Unknown,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,13.5,375.0,2026-07-31
+"Đường Lê Đức Thọ, 13, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,118.0,5.2,,0,6.0,Hẻm xe hơi,Unknown,Unknown,3.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.5,80.50847457627118,2026-11-27
+"Đường Phạm Văn Chiêu, 9, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,60.0,4.0,16.0,0,,Hẻm xe hơi,Unknown,Unknown,3.0,8.0,8.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.6,93.33333333333333,2026-11-25
+"Đường Phan Văn Trị, 2, Quận 5, TP. HCM",Quận 5,Trung tâm,55.0,4.5,12.0,0,,Hẻm nhỏ,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.68,103.27272727272727,2026-11-20
+"Đường 21, 8, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,84.0,4.0,21.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.95,82.73809523809524,2026-11-30
+"Đường Quang Trung, 8, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,85.0,4.0,,0,,Unknown,Tây,Unknown,4.0,4.0,6.0,1,Sổ đỏ/ Sổ hồng,Unknown,13.5,158.8235294117647,2026-11-30
+"Đường Nguyễn Văn Nghi, 7, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,97.0,4.1,24.0,0,,Mặt tiền,Unknown,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,17.2,177.31958762886597,2026-12-03
+"Đường Tô Ký, Thới Tam Thôn, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,234.0,7.5,33.0,0,,Mặt tiền,Unknown,Unknown,9.0,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,25.4,108.54700854700855,2026-11-21
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,53.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,7.2,135.8490566037736,2026-06-21
+"Đường Dương Cát Lợi, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,60.0,5.0,12.0,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.5,141.66666666666666,2026-06-23
+"Đường Nguyễn Thị Thập, Phú Thuận, Quận 7, TP. HCM",Quận 7,Cận trung tâm,125.0,5.0,25.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.3,82.4,2026-12-21
+"Đường 40, Linh Xuân, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,72.0,,,0,12.0,Mặt tiền,Đông Nam,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.99,110.97222222222223,2026-12-16
+"Đường Số 18, Hiệp Bình Chánh, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,58.0,3.3,15.0,0,,Unknown,Unknown,Unknown,3.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.18,106.55172413793103,2026-12-19
+"Đường Số 48, Hiệp Bình Chánh, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,106.0,5.0,21.0,0,,Unknown,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.18,58.301886792452834,2026-12-18
+"Đường Tỉnh lộ 43, Tam Bình, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,56.0,4.0,14.0,0,,Unknown,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.96,106.42857142857143,2026-12-17
+"Đường Số 26, Hiệp Bình Chánh, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,52.0,4.0,13.0,0,,Unknown,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.78,149.6153846153846,2026-12-21
+"Đường Cách Mạng Tháng Tám, 5, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,41.0,4.0,10.0,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.38,180.0,2026-11-25
+"Đường Lạc Long Quân, 11, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,115.0,5.0,23.0,0,,Mặt tiền,Unknown,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,23.5,204.34782608695653,2026-11-25
+"Đường C18, 12, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,138.0,10.3,13.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,28.9,209.42028985507247,2026-11-26
+"Đường Lê Cao Lãng, Phú Thạnh, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,140.0,7.0,20.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,15.5,110.71428571428571,2026-12-20
+"Đường Đàm Thận Huy, Tân Quý, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,44.0,7.0,6.0,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.9,225.0,2026-12-16
+"Đường Lê Trọng Tấn, Bình Hưng Hòa, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,93.0,4.9,22.0,0,,Mặt tiền,Unknown,Unknown,2.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.6,60.215053763440864,2026-11-25
+"Đường Bùi Thị Xuân, 2, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,86.0,5.5,21.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.95,127.32558139534883,2026-12-19
+"Đường Dạ Nam, 2, Quận 8, TP. HCM",Quận 8,Cận trung tâm,72.0,4.8,15.0,0,,Mặt tiền,Unknown,Unknown,2.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.0,138.88888888888889,2026-12-18
+"Đường Trịnh Quang Nghị, 7, Quận 8, TP. HCM",Quận 8,Cận trung tâm,120.0,,,0,20.0,Mặt tiền,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,12.0,100.0,2026-12-19
+"Đường 1, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,37.0,4.0,9.3,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.4,172.97297297297297,2026-11-23
+"Đường 1, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,60.0,5.0,,0,5.0,Hẻm xe hơi,Unknown,Unknown,2.0,3.0,,0,Sổ đỏ/ Sổ hồng,Full nội thất,7.9,131.66666666666666,2026-11-17
+"Đường 1, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,58.0,4.8,12.2,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.5,129.31034482758622,2026-11-21
+"Đường 1, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,50.0,4.25,12.0,0,,Hẻm xe hơi,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.95,179.0,2026-11-21
+"Đường / Phố, Quận 7, TP. HCM",Quận 7,Cận trung tâm,33.0,4.0,8.0,0,,Mặt tiền,Unknown,Unknown,5.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.2,157.57575757575756,2026-07-09
+"Đường 1, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,45.0,4.0,11.0,0,4.0,Hẻm xe hơi,Unknown,Unknown,2.0,3.0,,0,Sổ đỏ/ Sổ hồng,Unknown,3.35,74.44444444444444,2026-12-10
+"Đường Lê Văn Quới, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,50.0,4.0,13.0,0,,Hẻm xe hơi,Unknown,Unknown,3.0,5.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.8,136.0,2026-12-08
+"Đường Bình Trị Đông, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,135.0,4.5,30.0,0,,Mặt tiền,Unknown,Unknown,6.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.9,65.92592592592592,2026-12-05
+"Đường Bình Trị Đông, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,107.0,4.0,27.0,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.9,101.86915887850468,2026-12-02
+"Đường Huỳnh Tấn Phát, Bình Thuận, Quận 7, TP. HCM",Quận 7,Cận trung tâm,150.0,6.0,,0,,Unknown,Tây,Unknown,,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,13.5,90.0,2026-11-30
+"Đường Huỳnh Tấn Phát, Tân Phú, Quận 7, TP. HCM",Quận 7,Cận trung tâm,47.0,6.35,,0,,Hẻm nhỏ,Đông,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.85,103.19148936170212,2026-12-19
+"Đường Đường số 3 KDC Hai Thành, Tân Tạo A, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,170.0,11.0,,0,12.0,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,14.0,82.3529411764706,2026-12-16
+"đường 1B, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,68.0,4.0,17.0,0,,Hẻm nhỏ,Unknown,Unknown,4.0,5.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.8,114.70588235294117,2026-12-17
+"Đường Đông Thạnh 7-3, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,80.0,5.0,,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,6.5,81.25,2026-11-18
+"Đường Quốc Lộ 13, Hiệp Bình Phước, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,185.0,6.0,30.0,0,,Mặt tiền,Unknown,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,26.9,145.40540540540542,2026-12-16
+"Đường Lê Văn Chí, Linh Trung, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,60.0,4.0,15.0,0,,Unknown,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.44,124.0,2026-12-14
+"Đường Hậu Giang, 11, Quận 6, TP. HCM",Quận 6,Cận trung tâm,42.0,5.0,8.3,0,,Hẻm xe hơi,Unknown,Unknown,5.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.9,211.9047619047619,2026-05-12
+"Đường Nguyễn Đình Chi, 5, Quận 6, TP. HCM",Quận 6,Cận trung tâm,115.0,4.5,22.0,0,,Hẻm xe hơi,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.8,67.82608695652173,2026-04-10
+"Đường Văn Thân, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,48.0,4.9,12.0,0,,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.8,141.66666666666666,2026-03-18
+"Đường Văn Thân, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,48.0,4.9,12.0,0,,Hẻm xe hơi,Unknown,Unknown,4.0,8.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.6,137.5,2026-03-18
+"Đường Hưng Phú, 10, Quận 8, TP. HCM",Quận 8,Cận trung tâm,32.0,6.3,5.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.35,104.6875,2026-12-14
+"Đường Nguyễn Thị Tần, 2, Quận 8, TP. HCM",Quận 8,Cận trung tâm,58.0,4.15,14.0,0,,Hẻm nhỏ,Unknown,Unknown,4.0,8.0,9.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.0,137.93103448275863,2026-12-17
+"Đường Hoàng Văn Thụ, 4, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,79.0,4.3,18.5,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,15.95,201.8987341772152,2026-12-16
+"Đường Trung Mỹ Tây, Trung Mỹ Tây, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,21.0,3.0,5.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.05,50.0,2026-12-14
+"206 Lạc Long Quân, Quận 11, TP. HCM",Quận 11,Cận trung tâm,32.0,3.2,10.0,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.2,225.0,2026-08-18
+"Đường Lê Văn Lương, Phước Kiển, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,85.0,5.0,17.0,0,,Unknown,Unknown,Unknown,5.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.9,104.70588235294117,2026-06-23
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,144.0,12.0,12.0,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.8,61.111111111111114,2026-06-24
+"76 Dương Cát Lợi, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,50.0,,,0,7.0,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.5,110.0,2026-06-30
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,66.0,4.0,16.5,0,,Unknown,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.0,75.75757575757575,2026-06-27
+"Đường Dương Cát Lợi, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,50.0,,,0,8.0,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,7.2,144.0,2026-11-17
+"Lạc Long Quân, Quận 11, TP. HCM",Quận 11,Cận trung tâm,60.0,4.0,15.0,0,,Hẻm nhỏ,Unknown,Unknown,2.0,3.0,3.0,0,Sổ đỏ,Unknown,7.5,125.0,2026-12-08
+"Đường Bình Thới, 10, Quận 11, TP. HCM",Quận 11,Cận trung tâm,80.0,5.1,20.0,0,,Mặt tiền,Unknown,Unknown,5.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,18.5,231.25,2026-11-21
+"Đường Bùi Minh Trực, 5, Quận 8, TP. HCM",Quận 8,Cận trung tâm,16.0,4.0,4.0,0,3.0,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.75,171.875,2026-12-17
+"Đường Nguyễn Duy, 9, Quận 8, TP. HCM",Quận 8,Cận trung tâm,17.0,3.3,5.0,0,4.0,Hẻm xe hơi,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.62,154.11764705882354,2026-12-16
+"Đường Phạm Thế Hiển, 4, Quận 8, TP. HCM",Quận 8,Cận trung tâm,47.0,3.1,15.0,0,,Hẻm nhỏ,Unknown,Unknown,,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,6.95,147.87234042553192,2026-12-16
+"Đường Tỉnh lộ 8, Bình Mỹ, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,96.0,8.0,12.0,0,4.0,Hẻm xe hơi,Unknown,Unknown,,1.0,1.0,0,Hợp đồng mua bán,Unknown,1.05,10.9375,2026-06-16
+"Đường Thái Phiên, 2, Quận 11, TP. HCM",Quận 11,Cận trung tâm,43.0,3.8,11.5,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.08,164.65116279069767,2026-05-21
+"Đường Dương Thị Mười, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,70.0,6.0,6.0,0,,Mặt tiền,Unknown,Unknown,6.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.5,150.0,2026-12-11
+"Đường Lê Văn Khương, Tân Thới Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,60.0,,,0,,Hẻm xe hơi,Đông,Unknown,5.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.55,92.5,2026-12-13
+"Nguyễn Văn Khạ, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,951.0,9.0,55.0,0,,Mặt tiền,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.3,9.779179810725552,2026-12-11
+"Đường ĐINH CÔNG TRÁNG, Tân Định, Quận 1, TP. HCM",Quận 1,Trung tâm,75.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,6.0,1,Sổ đỏ/ Sổ hồng,Unknown,19.4,258.6666666666667,2026-12-18
+"Đường ĐINH TIÊN HOÀNG, Tân Định, Quận 1, TP. HCM",Quận 1,Trung tâm,79.0,4.1,,0,,Hẻm xe hơi,Unknown,Unknown,2.0,5.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,14.0,177.21518987341773,2026-12-18
+"Đường TRẦN QUANG DIỆU, 12, Quận 3, TP. HCM",Quận 3,Trung tâm,74.0,5.0,6.0,1,,Hẻm xe hơi,Unknown,Unknown,4.0,1.0,,0,Sổ đỏ/ Sổ hồng,Unknown,19.0,256.7567567567568,2026-12-01
+"Trương Thị Nguýt, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,261.0,15.0,20.0,0,,Mặt tiền,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.8,10.727969348659004,2026-05-10
+"Lê Thị Bay , Tân Thạnh Đông, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,140.0,5.0,28.0,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.55,18.214285714285715,2026-05-12
+"49/1c duong 164 xa binh my huyen cu chi, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,200.0,,,0,,Mặt tiền,Tây Bắc,Tây Bắc,,5.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.5,22.5,2026-06-21
+"1/, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,1030.0,18.7,34.0,0,4.5,Hẻm xe hơi,Unknown,Unknown,,4.0,4.0,0,Unknown,Unknown,16.0,15.533980582524272,2026-08-08
+"Đường , Củ Chi, TP. HCM",Củ Chi,Ngoại thành,105.0,5.0,4.0,1,,Unknown,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.5,42.857142857142854,2026-11-23
+"Xã Trung An, Huyện Củ Chi, Hồ Chí Minh",Củ Chi,Ngoại thành,170.0,10.0,17.0,0,,Mặt tiền,Unknown,Unknown,,3.0,2.0,0,Sổ hồng riêng,Unknown,4.0,23.529411764705884,2026-12-04
+"1/ Suối Lội, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,98.0,5.2,19.0,0,,Hẻm nhỏ,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.6,36.734693877551024,2026-12-09
+"đường Phạm Thị Trâm, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,160.0,8.5,18.0,0,,Mặt tiền,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.1,25.625,2026-12-09
+"Đường NGUYỄN ĐÌNH CHIỂU, Đa Kao, Quận 1, TP. HCM",Quận 1,Trung tâm,63.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,5.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,25.0,396.8253968253968,2026-12-20
+Lạc Long Quân Phường 5 Quận 11 Hồ Chí Minh,Quận 11,Cận trung tâm,22.0,,,0,4.0,Hẻm xe hơi,Unknown,Unknown,3.0,2.0,2.0,0,Sổ hồng riêng,Unknown,4.15,188.63636363636363,2026-05-22
+"Đường Võ Thị Thừa, An Phú Đông, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,83.0,,,0,12.0,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.4,77.10843373493977,2026-12-09
+"Đường Trần Thị Hè, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,73.0,,,0,12.0,Mặt tiền,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.8,93.15068493150685,2026-12-09
+"Đường Lâm Thị Hố, Tân Chánh Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,80.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,5.0,6.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.4,92.5,2026-12-11
+"Đường Lê Văn Khương, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,220.0,,,0,12.0,Mặt tiền,Unknown,Unknown,3.0,4.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,18.3,83.18181818181819,2026-12-12
+"Đường Nguyễn Thị Đặng, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,160.0,,,0,12.0,Mặt tiền,Unknown,Unknown,4.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,16.5,103.125,2026-12-12
+"Đường Thới An 12, Thới An, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,80.0,,,0,,Unknown,Unknown,Unknown,6.0,5.0,6.0,1,Sổ đỏ/ Sổ hồng,Full nội thất,7.8,97.5,2026-12-12
+"Đường Lê Văn Khương, Tân Thới Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,93.0,5.0,7.0,1,,Hẻm xe hơi,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.3,46.236559139784944,2026-12-13
+"Đường Tân Thới Hiệp 21, Tân Thới Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,48.0,,,0,6.0,Mặt tiền,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.9,102.08333333333333,2026-12-15
+"Đường Tân Thới Nhất 1, Tân Thới Nhất, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,100.0,5.0,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.49,74.9,2026-12-15
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,97.0,4.0,5.0,1,,Unknown,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.2,74.22680412371135,2026-12-02
+"Đường LÊ VĂN LƯƠNG, NHƠN ĐỨC, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,86.0,6.0,,0,,Hẻm xe hơi,Unknown,Unknown,2.0,4.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.3,38.372093023255815,2026-12-04
+"Đường Bình Đông, 14, Quận 8, TP. HCM",Quận 8,Cận trung tâm,268.0,9.4,27.0,0,,Hẻm nhỏ,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,14.0,52.23880597014925,2026-12-15
+"Đường Nguyễn Duy, 9, Quận 8, TP. HCM",Quận 8,Cận trung tâm,20.0,5.0,4.0,0,,Mặt tiền,Unknown,Unknown,,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.68,234.0,2026-12-15
+"Đường Tuy Lý Vương, 12, Quận 8, TP. HCM",Quận 8,Cận trung tâm,42.0,3.1,13.5,0,,Unknown,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.28,101.9047619047619,2026-12-17
+"Đường Tạ Quang Bửu, 1, Quận 8, TP. HCM",Quận 8,Cận trung tâm,124.0,4.0,31.0,0,,Mặt tiền,Unknown,Unknown,,4.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,28.0,225.80645161290323,2026-12-18
+"Đường Nguyễn Trọng Lội, 4, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,130.0,,,0,,Unknown,Đông Bắc,Unknown,6.0,8.0,9.0,1,Sổ đỏ/ Sổ hồng,Unknown,29.5,226.92307692307693,2026-12-08
+"Đường 1, 8, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,45.0,,,0,,Unknown,Unknown,Unknown,5.0,4.0,4.0,1,Sổ đỏ/ Sổ hồng,Full nội thất,9.99,222.0,2026-12-09
+"Lạc Long Quân, Phường 3, Quận 11, Hồ Chí Minh",Quận 11,Cận trung tâm,33.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,3.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.79,175.45454545454547,2026-05-15
+"Đường Tám Danh, 4, Quận 8, TP. HCM",Quận 8,Cận trung tâm,20.0,3.3,6.0,0,,Mặt tiền,Unknown,Unknown,,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.86,193.0,2026-12-18
+"Đường Cao Xuân Dục, 12, Quận 8, TP. HCM",Quận 8,Cận trung tâm,28.0,3.5,8.0,0,,Mặt tiền,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.48,124.28571428571429,2026-12-18
+"125, Quận 8, TP. HCM",Quận 8,Cận trung tâm,65.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,3.0,6.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.28,112.0,2026-12-20
+"96, Quận 7, TP. HCM",Quận 7,Cận trung tâm,96.0,4.8,20.0,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.5,67.70833333333333,2026-07-22
+"Nguyễn Thị XIếu, Quận 7, TP. HCM",Quận 7,Cận trung tâm,42.0,,,0,,Mặt tiền,Unknown,Unknown,2.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,4.5,107.14285714285714,2026-08-11
+"Đường Nguyễn Thị Thập, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,48.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.3,110.41666666666667,2026-11-25
+"Đường Lê Văn Quới, Bình Trị Đông A, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,49.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.9,120.40816326530613,2026-12-11
+Liên khu 8-9 Phường Bình Hưng Hòa A Bình Tân Hồ Chí Minh,Bình Tân,Vùng ven nội thành,60.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.35,105.83333333333333,2026-12-12
+"Đường 1, An Lạc, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,68.0,4.0,17.0,0,,Hẻm xe hơi,Unknown,Unknown,,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.7,127.94117647058823,2026-12-14
+"Đường Tô Ký, Tân Xuân, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,240.0,8.0,30.0,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,26.0,108.33333333333333,2026-12-09
+"Đường Phạm Văn Chí, 12, Quận 6, TP. HCM",Quận 6,Cận trung tâm,54.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.5,120.37037037037037,2026-04-16
+"Đường Tân Hòa Đông, 4, Quận 6, TP. HCM",Quận 6,Cận trung tâm,50.0,,,0,,Mặt tiền,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,3.7,74.0,2026-04-20
+"Đường Bình Tiên, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,21.0,3.4,6.0,0,,Unknown,Unknown,Unknown,2.0,,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.35,111.9047619047619,2026-06-01
+"Đường Phạm Văn Bạch, 15, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,36.0,,,0,3.5,Mặt tiền,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.59,127.5,2026-11-24
+"Đường Nơ Trang Long, 13, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,35.0,5.0,,0,,Mặt tiền,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.8,165.71428571428572,2026-12-09
+"Đường Nguyễn Trọng Tuyển, 15, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,40.0,10.0,,0,,Mặt tiền,Unknown,Unknown,5.0,5.0,4.0,1,Sổ đỏ/ Sổ hồng,Unknown,8.3,207.5,2026-05-23
+"Đường Huỳnh Văn Bánh, 13, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,99.0,,,0,,Hẻm xe hơi,Tây Bắc,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.7,108.08080808080808,2026-12-13
+"Đường Thành Thái, 14, Quận 10, TP. HCM",Quận 10,Trung tâm,82.0,,,0,,Hẻm xe hơi,Đông Bắc,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.35,89.63414634146342,2026-11-18
+"Thành phố Hồ Chí Minh, Quận 10",Quận 10,Trung tâm,55.0,7.0,,0,,Hẻm xe hơi,Unknown,Unknown,5.0,8.0,8.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.0,145.45454545454547,2026-11-23
+"Đường 1, Hiệp Bình Chánh, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,60.0,4.0,14.0,0,,Hẻm xe hơi,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.9,115.0,2026-12-04
+"Đường ĐT 743, An Phú, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,92.0,5.0,18.5,0,,Unknown,Unknown,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.5,59.78260869565217,2026-12-05
+"Đường Bình Chiểu, Bình Chiểu, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,79.0,,,0,,Hẻm xe hơi,Đông,Unknown,3.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.0,88.60759493670886,2026-12-05
+"Đường Ngô Chí Quốc, Bình Chiểu, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,168.0,4.5,37.0,0,,Unknown,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.68,39.76190476190476,2026-12-09
+"Nguyễn Thị Da , xã Bình Mỹ, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,67.0,4.0,16.0,0,,Hẻm xe hơi,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.65,39.55223880597015,2026-12-18
+"Đường Phạm Thị Giây, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,115.0,5.0,23.0,0,,Hẻm xe hơi,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.95,60.43478260869565,2026-06-16
+"Đường NGUYỄN HỮU TRÍ, Tân Nhựt, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,173.0,4.4,39.4,0,,Mặt tiền,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.9,57.225433526011564,2026-12-03
+"Đường HUỲNH TẤN PHÁT, NHÀ BÈ, TP. HCM",Nhà Bè,Ngoại thành,49.0,5.5,9.0,0,,Hẻm nhỏ,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.6,53.06122448979592,2026-12-04
+"Đường Đoàn Nguyễn Tuân, Tân Quý Tây, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,92.0,5.0,18.0,0,,Hẻm xe hơi,Unknown,Unknown,,3.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.65,39.67391304347826,2026-06-25
+"Đường Đường số 9, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,64.0,4.0,16.0,0,,Mặt tiền,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.75,121.09375,2026-11-18
+"Đường Tô Hiến Thành, 15, Quận 10, TP. HCM",Quận 10,Trung tâm,126.0,,,0,,Hẻm xe hơi,Tây Nam,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.0,95.23809523809524,2026-12-17
+"Đường Quang Trung, 8, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,71.0,,,0,,Hẻm xe hơi,Unknown,Unknown,6.0,5.0,6.0,1,Sổ đỏ/ Sổ hồng,Full nội thất,14.9,209.85915492957747,2026-12-01
+"Đường Số 14, 8, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,84.0,,,0,,Mặt tiền,Unknown,Unknown,5.0,4.0,6.0,1,Sổ đỏ/ Sổ hồng,Full nội thất,11.0,130.95238095238096,2026-12-03
+"Đường Số 11, 4, Quận 4, TP. HCM",Quận 4,Trung tâm,32.0,5.7,,0,,Mặt tiền,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.0,281.25,2026-11-26
+"Đường Đoàn Văn Bơ, 16, Quận 4, TP. HCM",Quận 4,Trung tâm,28.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.7,132.14285714285714,2026-11-26
+"Đường Đoàn Văn Bơ, 14, Quận 4, TP. HCM",Quận 4,Trung tâm,45.0,3.2,13.7,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.7,126.66666666666667,2026-12-13
+"Đường Hiệp Thành 5, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,100.0,5.0,,0,,Hẻm nhỏ,Unknown,Unknown,3.0,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.4,84.0,2026-12-15
+"Đường Lê Văn Khương, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,64.0,,,0,4.0,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.8,75.0,2026-12-15
+"Đường Tân Chánh Hiệp 21, Trung Mỹ Tây, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,76.0,,,0,8.0,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.4,71.05263157894737,2026-12-16
+"Đường Dương Thị Mười, Trung Mỹ Tây, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,50.0,5.0,,0,,Hẻm nhỏ,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.4,88.0,2026-12-16
+"Đường Thới An 13, Thới An, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,65.0,4.5,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.7,87.6923076923077,2026-12-17
+"Đường Lê Văn Khương, Thới An, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,50.0,,,0,8.0,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.6,112.0,2026-12-18
+"Đường Quang Trung, 9, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,80.0,5.1,15.5,0,,Hẻm xe hơi,Unknown,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,75.0,2026-11-25
+"Đường Bùi Thanh Khiết, Tân Túc, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,427.0,14.0,25.0,0,,Hẻm xe hơi,Unknown,Unknown,,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,14.05152224824356,2026-11-25
+"Đường Đường số 54, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,64.0,4.0,16.0,0,,Hẻm xe hơi,Unknown,Unknown,,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.9,76.5625,2026-12-01
+"Đường Phạm Hùng, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,64.0,4.0,16.0,0,,Hẻm xe hơi,Unknown,Unknown,,6.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,13.3,207.8125,2026-12-02
+"Xã Phú Hòa Đông, Huyện Củ Chi, Hồ Chí Minh",Củ Chi,Ngoại thành,210.0,10.0,21.0,0,,Mặt tiền,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.2,15.238095238095237,2026-05-05
+"Đường Phùng Thị Liếu, Phú Hòa Đông, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,57.0,,,0,6.0,Mặt tiền,Unknown,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,8.0,140.35087719298247,2026-04-28
+"Đường 30/4, Cần Thạnh, Cần Giờ, TP. HCM",Cần Giờ,Ngoại thành,100.0,50.0,,0,,Unknown,Đông Bắc,Unknown,,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,17.6,176.0,2026-11-21
+"Đường 30/4, Cần Thạnh, Cần Giờ, TP. HCM",Cần Giờ,Ngoại thành,100.0,,,0,50.0,Hẻm xe hơi,Tây Nam,Unknown,,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,18.1,181.0,2026-11-21
+"Đường Duyên Hải, Cần Giờ, TP. HCM",Cần Giờ,Ngoại thành,77.0,6.0,13.0,0,,Hẻm xe hơi,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.6,59.74025974025974,2026-03-23
+"Đường 15B, Bến Nghé, Quận 1, TP. HCM",Quận 1,Trung tâm,46.0,,,0,,Mặt tiền,Unknown,Unknown,3.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.3,50.0,2026-12-16
+"Đường Tân Thới Nhất 8, Đông Hưng Thuận, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,30.0,,,0,,Mặt tiền,Unknown,Unknown,2.0,1.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.15,105.0,2026-12-16
+"Đường Trương Thị Hoa, Tân Thới Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,60.0,,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.8,96.66666666666667,2026-12-17
+"Đường Nguyễn Văn Khối, 11, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,53.0,,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.5,122.64150943396227,2026-11-24
+"Đường Nguyễn Văn Lượng, 17, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,40.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,8.88,222.0,2026-11-27
+"Đường 51, 14, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,64.0,4.0,16.0,0,12.0,Hẻm xe hơi,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,10.5,164.0625,2026-11-28
+"Đường Quang Trung, 10, Gò Vấp, TP. HCM",Gò Vấp,Cận trung tâm,27.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.8,103.70370370370371,2026-12-04
+"Đường Tây Thạnh, Tây Thạnh, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,40.0,,,0,,Hẻm xe hơi,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.69,117.25,2026-12-13
+"Đường Trần Văn Quang, 10, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,56.0,,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,7.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.99,142.67857142857142,2026-11-24
+Ông Ích Khiêm Phường 14 Quận 11 Hồ Chí Minh,Quận 11,Cận trung tâm,23.0,,,0,,Mặt tiền,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.2,139.1304347826087,2026-05-20
+"Đường Lạc Long Quân, 12, Quận 11, TP. HCM",Quận 11,Cận trung tâm,32.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.85,120.3125,2026-05-25
+"Đường Bình Thới, 14, Quận 11, TP. HCM",Quận 11,Cận trung tâm,18.0,,,0,,Hẻm xe hơi,Unknown,Unknown,3.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.9,161.11111111111111,2026-06-03
+"Đường Lò Siêu, 1, Quận 11, TP. HCM",Quận 11,Cận trung tâm,24.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.6,108.33333333333333,2026-06-05
+"🏡 NHÀ ĐẸP Q.11 – LẠC LONG QUÂN | 1 TRỆT 1 LẦU | 2PN | CHỈ 2.89 TỶ, Quận 11, TP. HCM",Quận 11,Cận trung tâm,31.0,,,0,,Hẻm xe hơi,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.89,93.2258064516129,2026-07-24
+"Đường Tỉnh Lộ 10, Bình Trị Đông, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,438.0,,,0,,Mặt tiền,Unknown,Unknown,5.0,15.0,15.0,0,Sổ đỏ/ Sổ hồng,Unknown,17.0,38.81278538812786,2026-12-18
+"Đường Tân Thới Hiệp 21, Tân Thới Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,45.0,,,0,,Hẻm xe hơi,Unknown,Unknown,5.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.55,78.88888888888889,2026-12-15
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,100.0,3.0,,0,,Hẻm nhỏ,Unknown,Unknown,,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.0,50.0,2026-06-26
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,62.0,6.2,,0,,Mặt tiền,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.99,32.096774193548384,2026-11-17
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,127.0,,,0,,Unknown,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,47.24409448818898,2026-11-19
+"Đường Dương Cát Lợi, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,55.0,,,0,,Hẻm xe hơi,Unknown,Unknown,3.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,109.0909090909091,2026-11-28
+"Đường Phú Thọ, 1, Quận 11, TP. HCM",Quận 11,Cận trung tâm,37.0,,,0,3.0,Hẻm xe hơi,Unknown,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.28,115.67567567567568,2026-11-17
+"Đường Tám Danh, 4, Quận 8, TP. HCM",Quận 8,Cận trung tâm,20.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,1.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.98,149.0,2026-12-15
+"Đường Tùng Thiện Vương, 12, Quận 8, TP. HCM",Quận 8,Cận trung tâm,85.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.5,147.05882352941177,2026-12-16
+"39, Quận 8, TP. HCM",Quận 8,Cận trung tâm,100.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,3.0,0,Sổ hồng riêng,Unknown,18.0,180.0,2026-12-18
+"28, Quận 8, TP. HCM",Quận 8,Cận trung tâm,50.0,,,0,,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.38,147.6,2026-12-19
+"Hẻm 30, Quận 7, TP. HCM",Quận 7,Cận trung tâm,50.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Full nội thất,5.8,116.0,2026-07-18
+"Lê Văn Lương, Quận 7, TP. HCM",Quận 7,Cận trung tâm,46.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.1,89.1304347826087,2026-08-07
+"Đường 1, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,50.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.0,120.0,2026-11-24
+"Đường Huỳnh Tấn Phát, Bình Thuận, Quận 7, TP. HCM",Quận 7,Cận trung tâm,48.0,,,0,,Hẻm nhỏ,Unknown,Unknown,3.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.7,118.75,2026-11-26
+"Đường Tỉnh Lộ 10, Tân Tạo, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,246.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,19.6,79.67479674796748,2026-12-10
+"Đường Huỳnh Tấn Phát, Bình Thuận, Quận 7, TP. HCM",Quận 7,Cận trung tâm,100.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,4.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.2,62.0,2026-11-26
+"Đường Trần Xuân Soạn, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,50.0,5.0,,0,,Unknown,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.95,79.0,2026-11-27
+"Đường 12, Tân Hưng, Quận 7, TP. HCM",Quận 7,Cận trung tâm,60.0,,,0,,Hẻm nhỏ,Unknown,Unknown,5.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,13.5,225.0,2026-12-13
+"Đường Quang Trung, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,454.0,14.0,,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,39.0,85.90308370044053,2026-11-17
+"Đường Vinhomes Sài Gòn Park, Tân Thới Nhì, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,96.0,,,0,,Unknown,Tây Nam,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.8,60.416666666666664,2026-11-21
+"Đường Trịnh Thị Miếng, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,32.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.2,37.5,2026-11-22
+"Đường Kênh An Hạ, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,60.0,,,0,,Unknown,Unknown,Unknown,4.0,6.0,7.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.7,78.33333333333333,2026-11-30
+"Đường Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,215.0,10.0,,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.0,32.55813953488372,2026-12-04
+"Đường Huỳnh Tấn Phát, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,50.0,,,0,,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.4,108.0,2026-06-19
+"Đường Hậu Giang, 12, Quận 6, TP. HCM",Quận 6,Cận trung tâm,39.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.5,89.74358974358974,2026-04-15
+"Hậu Giang, Quận 6, Hồ Chí Minh",Quận 6,Cận trung tâm,24.0,,,0,,Mặt tiền,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.6,150.0,2026-04-28
+"Đường Bình Tiên, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,18.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.2,122.22222222222223,2026-05-08
+"Đường Bình Tiên, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,24.0,,,0,,Hẻm xe hơi,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.0,125.0,2026-05-28
+"Đường Hậu Giang, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,39.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Hợp đồng mua bán,Unknown,2.4,61.53846153846154,2026-06-02
+"Đường Số 10, Linh Xuân, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,69.0,,,0,,Unknown,Unknown,Unknown,2.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.73,68.55072463768116,2026-12-15
+"Đường 970, Long Trường, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,60.0,,,0,,Unknown,Unknown,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Nội thất cơ bản,7.5,125.0,2026-12-16
+"Đường Số 48, Hiệp Bình Chánh, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,122.0,,,0,,Unknown,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.48,61.31147540983606,2026-12-19
+"Đường Bãi Sậy, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,27.0,,,0,,Mặt tiền,Unknown,Unknown,3.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.1,151.85185185185185,2026-06-04
+"Đường Nguyễn Văn Luông, 12, Quận 6, TP. HCM",Quận 6,Cận trung tâm,16.0,,,0,5.0,Hẻm xe hơi,Unknown,Unknown,4.0,2.0,,0,Sổ đỏ/ Sổ hồng,Unknown,3.1,193.75,2026-06-27
+"Đường Phạm Văn Chí, 3, Quận 6, TP. HCM",Quận 6,Cận trung tâm,48.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.4,112.5,2026-12-07
+An Dương Vương Phường 13 Quận 6 Hồ Chí Minh,Quận 6,Cận trung tâm,19.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.35,176.31578947368422,2026-12-19
+"Đường Điện Biên Phủ, 17, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,36.0,,,0,,Hẻm nhỏ,Unknown,Unknown,4.0,8.0,8.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.2,144.44444444444446,2026-12-09
+"Đường Xô Viết Nghệ Tĩnh, 22, Bình Thạnh, TP. HCM",Bình Thạnh,Trung tâm,58.0,,,0,,Unknown,Unknown,Unknown,1.0,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.5,112.06896551724138,2026-12-10
+"Đường Phùng Văn Cung, 4, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,42.0,,,0,,Mặt tiền,Unknown,Unknown,3.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.0,166.66666666666666,2026-06-19
+"Đường Nguyễn Kiệm, 9, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,75.0,,,0,6.0,Hẻm xe hơi,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.5,153.33333333333334,2026-06-26
+"Đường 1, 15, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,48.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.3,131.25,2026-12-01
+"Đường Công Nghệ Mới, Vĩnh Lộc B, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,68.0,,,0,,Unknown,Đông Bắc,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.0,29.41176470588235,2026-12-13
+"Đường Số 3, Tăng Nhơn Phú B, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,110.0,,,0,,Unknown,Unknown,Unknown,4.0,6.0,6.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.78,79.81818181818181,2026-12-03
+"Đường Số 12, Tam Bình, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,167.0,,,0,,Unknown,Unknown,Unknown,2.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,17.4,104.19161676646706,2026-12-05
+"Đường Số 160, Tăng Nhơn Phú A, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,54.0,,,0,,Unknown,Unknown,Unknown,2.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.13,95.0,2026-12-07
+"Đường Số 9, Linh Xuân, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,60.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.79,79.83333333333333,2026-12-11
+"Đường Đồng Tâm, Bà Điểm, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,42.0,,,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.3,126.19047619047619,2026-06-08
+"Đường Trung Lân 4, Bà Điểm, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,170.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,8.6,50.588235294117645,2026-06-08
+"Đường Tam Đông 7A, Thới Tam Thôn, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,95.0,,,0,4.0,Hẻm xe hơi,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.65,38.421052631578945,2026-06-10
+"Đường Thanh Niên, Xuân Thới Sơn, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,50.0,,,0,,Unknown,Unknown,Unknown,4.0,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.576,111.52,2026-06-17
+"Đường Xuân Thới Thượng 58C, Bà Điểm, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,106.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.8,64.15094339622641,2026-06-26
+"Đường Phan Văn Hớn, Bà Điểm, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,143.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.0,69.93006993006993,2026-06-26
+"Đường Đông Thạnh 4, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,90.0,,,0,,Unknown,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.15,68.33333333333333,2026-11-17
+"Đường 9, Phong Phú, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,137.0,7.0,,0,,Unknown,Unknown,Unknown,,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.3,89.78102189781022,2026-12-05
+"Đường Đường số 3, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,85.0,,,0,,Unknown,Unknown,Unknown,5.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,92.94117647058823,2026-12-08
+"Đường Nguyễn Hữu Thọ, Phước Kiển, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,140.0,,,0,,Unknown,Unknown,Unknown,,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Nội thất cao cấp,23.0,164.28571428571428,2026-12-08
+"VĨNH LỌC B, BÌNH CHÁNH, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,48.0,4.0,12.0,0,,Mặt tiền,Unknown,Unknown,,2.0,2.0,0,Unknown,Unknown,1.55,32.291666666666664,2026-07-27
+"Đường Đường số 9, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,80.0,,,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.0,112.5,2026-12-11
+"Đường An Dương Vương, 3, Quận 5, TP. HCM",Quận 5,Trung tâm,67.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,11.0,164.17910447761193,2026-05-04
+"Đường Trần Bình Trọng, 2, Quận 5, TP. HCM",Quận 5,Trung tâm,24.0,,,0,,Hẻm xe hơi,Unknown,Unknown,4.0,5.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.3,220.83333333333334,2026-05-27
+"Đường Bạch Vân, 5, Quận 5, TP. HCM",Quận 5,Trung tâm,18.0,,,0,,Hẻm nhỏ,Unknown,Unknown,4.0,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.45,136.11111111111111,2026-06-06
+"Đường Phạm Hữu Chí, 12, Quận 5, TP. HCM",Quận 5,Trung tâm,86.0,,,0,,Mặt tiền,Unknown,Unknown,6.0,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,24.0,279.06976744186045,2026-06-13
+"Đường Huỳnh Mẩn Đạ, 7, Quận 5, TP. HCM",Quận 5,Trung tâm,17.0,,,0,,Unknown,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.1,182.35294117647058,2026-06-14
+"Đường Phù Đổng Thiên Vương, 11, Quận 5, TP. HCM",Quận 5,Trung tâm,43.0,,,0,,Hẻm nhỏ,Unknown,Unknown,4.0,5.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.8,134.88372093023256,2026-11-17
+"Đường 5, 1, Quận 5, TP. HCM",Quận 5,Trung tâm,44.0,,,0,,Hẻm nhỏ,Đông,Unknown,,2.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.2,118.18181818181819,2026-12-09
+"Đường Tôn Đản, 10, Quận 4, TP. HCM",Quận 4,Trung tâm,100.0,,,0,,Unknown,Unknown,Unknown,3.0,8.0,9.0,0,Sổ đỏ/ Sổ hồng,Unknown,8.9,89.0,2026-11-26
+"Thành phố Hồ Chí Minh, Quận 4",Quận 4,Trung tâm,62.0,3.9,16.0,0,,Hẻm nhỏ,Unknown,Unknown,,5.0,6.0,0,Unknown,Unknown,7.5,120.96774193548387,2026-11-27
+"Đường Tôn Thất Thuyết, 3, Quận 4, TP. HCM",Quận 4,Trung tâm,70.0,6.2,,0,,Mặt tiền,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.2,102.85714285714286,2026-12-04
+"Đường Đoàn Văn Bơ, 18, Quận 4, TP. HCM",Quận 4,Trung tâm,40.0,,,0,,Mặt tiền,Unknown,Unknown,5.0,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.0,125.0,2026-12-15
+"Đường Số 7 Cư xá Đô Thành, 4, Quận 3, TP. HCM",Quận 3,Trung tâm,45.0,4.4,,0,,Hẻm xe hơi,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,7.9,175.55555555555554,2026-06-26
+"Đường Cao Thắng, 3, Quận 3, TP. HCM",Quận 3,Trung tâm,42.0,,,0,,Hẻm xe hơi,Unknown,Unknown,3.0,4.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,13.9,330.95238095238096,2026-11-21
+"Đường Đoàn Nguyễn Tuấn, Hưng Long, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,238.0,,,0,,Unknown,Unknown,Unknown,1.0,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.8,24.369747899159663,2026-11-18
+"Đường Liên ấp 2-6, Vĩnh Lộc A, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,203.0,,,0,,Mặt tiền,Unknown,Unknown,12.0,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.0,59.11330049261084,2026-11-23
+"Đường Đường số 11, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,80.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.5,118.75,2026-11-25
+"Đường Đường số 9, Bình Hưng, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,144.0,6.0,,0,,Mặt tiền,Unknown,Unknown,3.0,4.0,,0,Sổ đỏ/ Sổ hồng,Unknown,14.0,97.22222222222223,2026-11-28
+"Đường LÊ THỊ RIÊNG, Bến Thành, Quận 1, TP. HCM",Quận 1,Trung tâm,47.0,3.2,,0,,Mặt tiền,Unknown,Unknown,5.0,,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,19.0,404.25531914893617,2026-12-20
+"Đường Rừng Sác, Bình Khánh, Cần Giờ, TP. HCM",Cần Giờ,Ngoại thành,970.0,,,0,,Mặt tiền,Unknown,Unknown,,5.0,5.0,0,Sổ đỏ/ Sổ hồng,Unknown,52.0,53.608247422680414,2026-03-20
+"Đường 23/10, Cần Thạnh, Cần Giờ, TP. HCM",Cần Giờ,Ngoại thành,75.0,,,0,,Unknown,Unknown,Unknown,,6.0,7.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.1,161.33333333333334,2026-12-19
+"Đường Đoàn Nguyễn Tuấn, Tân Quý Tây, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,65.0,,,0,,Unknown,Unknown,Unknown,,1.0,1.0,0,Hợp đồng mua bán,Unknown,0.98,15.076923076923077,2026-06-25
+"Đường Đinh Công Tráng, Tân Định, Quận 1, TP. HCM",Quận 1,Trung tâm,75.0,4.0,,0,,Hẻm xe hơi,Unknown,Unknown,5.0,,,1,Sổ đỏ/ Sổ hồng,Unknown,19.0,253.33333333333334,2026-12-16
+"Đường Mai Bá Hương, Bình Lợi, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,40.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,1.0,1.0,0,Hợp đồng mua bán,Unknown,0.4,10.0,2026-12-17
+"Đường Nguyễn Hữu Trí, Tân Nhựt, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,374.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,3.0,,0,Sổ đỏ/ Sổ hồng,Unknown,1.37,3.663101604278075,2026-11-18
+"Đường Nguyễn Ảnh Thủ, Hiệp Thành, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,50.0,,,0,,Unknown,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.0,80.0,2026-12-20
+"Đường Nguyễn Ảnh Thủ, Tân Thới Hiệp, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,180.0,,,0,,Unknown,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,16.2,90.0,2026-12-16
+"Đường Võ Thị Phải, Thới An, Quận 12, TP. HCM",Quận 12,Vùng ven nội thành,50.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.5,70.0,2026-12-14
+"Đường Số 10, Hiệp Bình Phước, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,46.0,,,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.99,43.26086956521739,2026-12-03
+"Đường Số 22, Linh Đông, TP. Thủ Đức, TP. HCM",TP. Thủ Đức,Vùng ven nội thành,30.0,,,0,,Unknown,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.0,66.66666666666667,2026-11-30
+"Đường Dương Bá Trạc, 2, Quận 8, TP. HCM",Quận 8,Cận trung tâm,31.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,3.0,3.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.95,95.16129032258064,2026-12-15
+"Đường Hồng Bàng, 1, Quận 11, TP. HCM",Quận 11,Cận trung tâm,40.0,,,0,,Unknown,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.0,125.0,2026-05-22
+"Đường Nguyễn Bình, Phú Xuân, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,30.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.65,55.0,2026-11-22
+"Đường Hoàng Xuân Nhị, Phú Trung, Tân Phú, TP. HCM",Tân Phú,Cận trung tâm,90.0,,,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.0,111.11111111111111,2026-12-09
+"Đường Phan Huy Ích, 15, Tân Bình, TP. HCM",Tân Bình,Cận trung tâm,70.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,3.0,2.0,1,Sổ đỏ/ Sổ hồng,Unknown,4.3,61.42857142857143,2026-12-10
+"Đường Bình Tiên, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,18.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.5,138.88888888888889,2026-05-13
+"Đường Bình Tiên, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,20.0,,,0,,Unknown,Unknown,Unknown,4.0,3.0,,0,Sổ đỏ/ Sổ hồng,Unknown,2.6,130.0,2026-05-23
+"Đường Kênh An Hạ, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,50.0,,,0,,Unknown,Unknown,Unknown,,6.0,7.0,0,Sổ đỏ/ Sổ hồng,Unknown,4.7,94.0,2026-11-30
+"Đường , Phú Xuân, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,24.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,1.3,54.166666666666664,2026-06-19
+"Đường Đông Thạnh, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,80.0,,,0,,Unknown,Unknown,Unknown,,4.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.7,83.75,2026-11-20
+"Đường LÊ VĂN LƯƠNG, TÂN HƯNG, Quận 7, TP. HCM",Quận 7,Cận trung tâm,96.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,2.8,29.166666666666668,2026-12-15
+"502/11/13 Huỳnh Tấn Phát, Quận 7, TP. HCM",Quận 7,Cận trung tâm,152.7,,,0,,Hẻm xe hơi,Unknown,Unknown,,2.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,12.2,79.89521938441389,2026-07-17
+"861, Quận 7, TP. HCM",Quận 7,Cận trung tâm,44.0,,,0,,Unknown,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.2,118.18181818181819,2026-07-29
+"Đường Tám Danh, 4, Quận 8, TP. HCM",Quận 8,Cận trung tâm,49.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.35,109.18367346938776,2026-12-18
+"Lâm Văn Bền, Quận 7, TP. HCM",Quận 7,Cận trung tâm,64.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,4.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,6.39,99.84375,2026-07-17
+"Đường Huỳnh Thị Na, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,161.0,,,0,,Mặt tiền,Unknown,Unknown,,2.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,5.0,31.055900621118013,2026-06-24
+"Đường Mỹ Hòa, Tân Xuân, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,115.0,8.0,16.0,0,,Mặt tiền,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,13.2,114.78260869565217,2026-06-24
+"Đường Nguyễn Văn Bứa, Xuân Thới Sơn, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,160.0,,,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,10.0,62.5,2026-06-18
+"Đường Nguyễn Chí Thanh, 9, Quận 5, TP. HCM",Quận 5,Trung tâm,89.0,,,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,32.0,359.55056179775283,2026-05-17
+"Đường Quốc Lộ 22, Trung Chánh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,443.0,,,0,,Mặt tiền,Unknown,Unknown,,1.0,1.0,0,Sổ đỏ/ Sổ hồng,Unknown,53.9,121.6704288939052,2026-06-15
+"Đường Bình Tiên, 8, Quận 6, TP. HCM",Quận 6,Cận trung tâm,17.0,,,0,,Unknown,Unknown,Unknown,2.0,2.0,,0,Sổ đỏ/ Sổ hồng,Unknown,2.2,129.41176470588235,2026-05-31
+"Đường 1, Củ Chi, TP. HCM",Củ Chi,Ngoại thành,100.0,4.0,16.0,0,,Unknown,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,1.5,15.0,2026-05-26
+"Đường XÓM CHIẾU, 16, Quận 4, TP. HCM",Quận 4,Trung tâm,446.0,7.0,,0,,Mặt tiền,Unknown,Unknown,2.0,,,0,Sổ đỏ/ Sổ hồng,Unknown,53.0,118.83408071748879,2026-12-14
+"Thành phố Hồ Chí Minh, Quận 3",Quận 3,Trung tâm,29.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,3.0,4.0,0,Sổ đỏ/ Sổ hồng,Unknown,9.5,327.58620689655174,2026-07-03
+Tỉnh lộ 9 Xã Bình Mỹ Củ Chi Hồ Chí Minh,Củ Chi,Ngoại thành,90.0,,,0,,Unknown,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.35,37.22222222222222,2026-12-13
+"Đường 15B, Bến Nghé, Quận 1, TP. HCM",Quận 1,Trung tâm,86.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,3.0,2.0,0,Sổ đỏ/ Sổ hồng,Unknown,3.6,41.86046511627907,2026-12-14
+"Đường Phùng Văn Cung, 4, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,102.0,,,0,,Unknown,Unknown,Unknown,3.0,,,0,Sổ đỏ/ Sổ hồng,Unknown,7.5,73.52941176470588,2026-06-20
+"Đường Trần Hưng Đạo, 2, Quận 5, TP. HCM",Quận 5,Trung tâm,103.0,4.1,,0,,Mặt tiền,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,4.49,43.592233009708735,2026-03-21
+"Thành phố Hồ Chí Minh, Quận 10",Quận 10,Trung tâm,53.0,,,0,,Hẻm nhỏ,Unknown,Unknown,2.0,,,0,Sổ đỏ/ Sổ hồng,Unknown,7.8,147.16981132075472,2026-12-02
+"118/3/3 đường Nguyễn Chí Thanh, Phường 02, Quận 10, Tp. Hồ Chí Minh",Quận 10,Trung tâm,49.4,,,0,,Unknown,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Full nội thất,9.336,188.98785425101215,2026-07-22
+"Đường 30/4, Cần Thạnh, Cần Giờ, TP. HCM",Cần Giờ,Ngoại thành,150.0,,,0,14.0,Hẻm xe hơi,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,17.5,116.66666666666667,2026-11-21
+"Đường Nguyễn Cửu Phú, Tân Kiên, Bình Chánh, TP. HCM",Bình Chánh,Ngoại thành,200.0,,,0,4.5,Mặt tiền,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,14.9,74.5,2026-06-24
+"Đường Lò Siêu, 12, Quận 11, TP. HCM",Quận 11,Cận trung tâm,30.0,6.0,,0,,Mặt tiền,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,4.6,153.33333333333334,2026-05-24
+"40, Quận 8, TP. HCM",Quận 8,Cận trung tâm,80.0,,,0,,Mặt tiền,Unknown,Unknown,,3.0,,0,Sổ đỏ/ Sổ hồng,Unknown,9.5,118.75,2026-12-18
+"45, Quận 8, TP. HCM",Quận 8,Cận trung tâm,60.0,,,0,,Hẻm xe hơi,Unknown,Unknown,,6.0,,0,Sổ đỏ/ Sổ hồng,Unknown,9.2,153.33333333333334,2026-12-16
+"Đường 1, 13, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,65.0,,,0,,Mặt tiền,Unknown,Unknown,4.0,,,1,Sổ đỏ/ Sổ hồng,Unknown,14.0,215.3846153846154,2026-06-09
+"Thành phố Hồ Chí Minh, Quận 6",Quận 6,Cận trung tâm,43.0,,,0,,Mặt tiền,Unknown,Unknown,2.0,,,0,Sổ đỏ/ Sổ hồng,Unknown,10.5,244.1860465116279,2026-08-20
+"Đường 22, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,100.0,,,0,,Unknown,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,2.1,21.0,2026-06-15
+"Đường Thích Quảng Đức, 4, Phú Nhuận, TP. HCM",Phú Nhuận,Trung tâm,137.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,14.5,105.83941605839416,2026-06-20
+"Đường Ấp 5, Đông Thạnh, Hóc Môn, TP. HCM",Hóc Môn,Ngoại thành,92.0,,,0,,Unknown,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,3.95,42.93478260869565,2026-12-03
+"Đường Phạm Hữu Lầu, Phước Kiển, Nhà Bè, TP. HCM",Nhà Bè,Ngoại thành,102.0,,,0,,Hẻm nhỏ,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,7.8,76.47058823529412,2026-11-22
+"Đường 1, Bình Hưng Hòa, Bình Tân, TP. HCM",Bình Tân,Vùng ven nội thành,50.0,,,0,,Unknown,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,3.15,63.0,2026-12-11
+"Đường Huỳnh Mẫn Đạt, 1, Quận 5, TP. HCM",Quận 5,Trung tâm,38.0,,,0,,Mặt tiền,Unknown,Unknown,,,,0,Sổ đỏ/ Sổ hồng,Unknown,13.0,342.10526315789474,2026-12-14

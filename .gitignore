@@ -1,0 +1,15 @@
+# Môi trường ảo Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dữ liệu thô tải về (dung lượng lớn, có thể tái tạo bằng fetch_html.py)
+data/raw_html/
+*.html.tmp
+smoke_test.csv
+smoke_urls.txt
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
