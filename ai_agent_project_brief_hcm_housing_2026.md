@@ -104,5 +104,5 @@ Xuất 8 biểu đồ PNG 300 DPI vào `reports/figures/`:
 ## 4. Lưu ý & Hạn chế dữ liệu cần nêu trong báo cáo
 * Giá trên web là **giá rao bán** (thường cao hơn giá giao dịch thực tế để thương lượng).
 * Một số tin nội thành nhập **diện tích sàn sử dụng** thay vì diện tích đất (`Area_Mismatch=1`) làm giảm ảo `Price_per_m2`.
-* `Cần Giờ` có mẫu nhỏ (`n=8`) và lẫn các tin nhà phố dự án Vinhomes đẩy trung vị đơn giá lên cao.
+* `Cần Giờ` có mẫu nhỏ (`n=7`, trung vị `116.7 triệu/m²`) và lẫn các tin nhà phố dự án Vinhomes đẩy trung vị đơn giá lên cao.
 * `Legal Status` mặc định `"Sổ đỏ/ Sổ hồng"` trên form đăng tin `batdongsan.vn` nên ít phương sai thực tế.
